@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Cool Center</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="seccion centrado">
+    <form id="formLogin" class="form caja" novalidate>
+      <h2>Iniciar sesión</h2>
+      <label>Correo <input name="email" type="email"></label>
+      <label>Contraseña <input name="password" type="password"></label>
+      <p id="error" class="error"></p>
+      <button class="btn" type="submit">Entrar</button>
+      <p class="nota">¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    </form>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

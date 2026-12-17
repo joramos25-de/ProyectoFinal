@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cool Center | Perfumería</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+
+  <header class="hero">
+    <h1>PerfuMen</h1>
+    <p>Fragancias para hombre. Encuentra tu aroma ideal.</p>
+    <a class="btn" href="#inventario">Ver inventario</a>
+    <a class="btn sec claro" href="#contacto">Contacto</a>
+  </header>
+
+  <main>
+    <section id="inventario" class="seccion">
+      <h2>Nuestras fragancias</h2>
+      <input id="buscador" class="buscador" type="search" placeholder="Buscar perfume, marca o categoría...">
+      <div id="filtros" class="filtros"></div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+      <form id="formContacto" class="form" novalidate>
+        <label>Nombre <input id="cNombre" type="text"></label>
+        <label>Correo <input id="cEmail" type="email"></label>
+        <label>Mensaje <textarea id="cMensaje" rows="4"></textarea></label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Modal detalles del producto -->
+  <div id="modal" class="modal">
+    <div class="modal-box">
+      <button id="cerrarModal" class="cerrar">×</button>
+      <h3 id="detalleTitulo"></h3>
+      <ul id="detalleLista" class="detalle"></ul>
+      <p class="precio" id="detallePrecio"></p>
+      <p class="nota">Solicita más información: el mensaje se llena automáticamente en el formulario de abajo.</p>
+      <button class="btn" onclick="cerrarModal(); document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Ir al formulario de contacto</button>
+    </div>
+  </div>
+
+  <footer>© 2026 Cool Center — Universidad Autónoma de Sinaloa</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/productos.js"></script>
+</body>
+</html>

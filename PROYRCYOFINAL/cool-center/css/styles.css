@@ -1,0 +1,65 @@
+:root { --c1:#8b4a6b; --c2:#4a1d3a; --bg:#faf6f2; --txt:#2b1b25; --gris:#64748b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--txt); }
+a { color: var(--c1); text-decoration: none; }
+
+.nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 5%; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08); flex-wrap: wrap; gap: 8px; }
+.logo { font-weight: 700; font-size: 1.3rem; color: var(--c2); }
+.links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+.user { color: var(--gris); font-size: .85rem; }
+.badge { background: var(--c1); color: #fff; border-radius: 99px; padding: 1px 8px; font-size: .75rem; }
+
+.hero { text-align: center; padding: 70px 5%; color: #fff; background: linear-gradient(135deg, var(--c2), var(--c1)); }
+.hero h1 { font-size: 2.6rem; margin-bottom: 10px; }
+.hero p { margin-bottom: 24px; font-size: 1.1rem; }
+
+.seccion { max-width: 1150px; margin: 0 auto; padding: 40px 5%; }
+.seccion h2 { margin-bottom: 18px; color: var(--c2); }
+.centrado { display: flex; justify-content: center; }
+
+.btn { display: inline-block; background: var(--c1); color: #fff; border: 0; padding: 10px 18px; border-radius: 8px;
+  cursor: pointer; font-size: .95rem; margin: 2px; }
+.btn:hover { background: var(--c2); }
+.btn.sec { background: #f3e8ee; color: var(--c2); }
+.btn.sec.claro { background: rgba(255,255,255,.2); color: #fff; }
+.btn.peligro { background: #fee2e2; color: #b91c1c; }
+
+.buscador { width: 100%; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 1rem; margin-bottom: 14px; }
+.filtros { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+.chip { border: 1px solid #e5d0db; background: #fff; padding: 6px 14px; border-radius: 99px; cursor: pointer; }
+.chip.activo { background: var(--c1); color: #fff; border-color: var(--c1); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 14px; padding: 18px; box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  display: flex; flex-direction: column; gap: 8px; transition: transform .15s; }
+.card:hover { transform: translateY(-4px); }
+.tag { font-size: .72rem; background: #f3e8ee; color: var(--c2); padding: 2px 10px; border-radius: 99px; align-self: flex-start; }
+.desc { color: var(--gris); font-size: .88rem; flex: 1; }
+.precio { font-weight: 700; font-size: 1.2rem; color: var(--c2); }
+.acciones { display: flex; gap: 6px; flex-wrap: wrap; }
+.vacio { color: var(--gris); padding: 20px 0; }
+
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 520px; }
+.form label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; }
+.form input, .form textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+.caja { background: #fff; padding: 28px; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,.08); width: 100%; }
+.error { color: #dc2626; font-size: .88rem; min-height: 1em; }
+.nota { color: var(--gris); font-size: .85rem; }
+
+.modal { position: fixed; inset: 0; background: rgba(15,23,42,.55); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+.modal.abierto { display: flex; }
+.modal-box { background: #fff; border-radius: 14px; padding: 26px; max-width: 460px; width: 100%; position: relative; display: flex; flex-direction: column; gap: 10px; }
+.cerrar { position: absolute; top: 10px; right: 14px; border: 0; background: none; font-size: 1.6rem; cursor: pointer; }
+.detalle { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; font-size: .9rem; }
+
+.tabla { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+.tabla th, .tabla td { padding: 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+.tabla th { background: #f3e8ee; color: var(--c2); }
+.cant { display: flex; align-items: center; gap: 8px; }
+.cant button { width: 28px; height: 28px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; }
+.total { text-align: right; font-size: 1.3rem; margin: 18px 0; }
+
+footer { text-align: center; padding: 24px; color: var(--gris); font-size: .85rem; }
+@media (max-width: 600px) { .hero h1 { font-size: 2rem; } .tabla { font-size: .8rem; } }
